@@ -12,7 +12,7 @@ ServerExe = r"C:\llama-cpp\llama-server.exe"
 class LlamaServerGUI:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("llama-server GUI")
+        self.root.title("llama-server-host")
         self.root.geometry("840x640")
         self.root.minsize(700, 520)
 
